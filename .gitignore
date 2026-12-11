@@ -3,3 +3,5 @@
 !check_port.py
 !check_svc.py
 !common.py
+!config.example.json
+!README.md
